@@ -1,11 +1,10 @@
 #  Installation
 
 ## Centos 7
-> -  yum -y update
-> - yum -y install git zlib-devel openssl-devel make autoconf automake gcc
+> - sudo yum -y update
+> - sudo yum -y install git zlib-devel openssl-devel make autoconf automake gcc
 > - git clone -b V_7_2 https://github.com/VerneGlobal/openssh-portable.git
 > - cd openssh-portable
-> - adduser sshd
 > - autoheader ; autoconf
 > - ./configure --prefix=$HOME/ssh-verne-hpn; make; make install
 
